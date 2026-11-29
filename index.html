@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Yahir Perez-Berrelleza - IT Portfolio</title>
+    <meta name="description" content="Portfolio of Yahir Perez-Berrelleza, a high school IT student (Class of 2027): networking, hardware and security projects, education and certifications." />
+    <meta name="theme-color" content="#121212" />
+
+    <!-- Link previews (LinkedIn, Discord, iMessage, X...). og:image must be a full address;
+         update it if the site address ever changes. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yahir Perez-Berrelleza - IT Portfolio" />
+    <meta property="og:title" content="Yahir Perez-Berrelleza - IT Portfolio" />
+    <meta property="og:description" content="Portfolio of Yahir Perez-Berrelleza, a high school IT student (Class of 2027): networking, hardware and security projects, education and certifications." />
+    <meta property="og:image" content="https://yahirpb-it-portfolio.netlify.app/assets/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="YP logo with the text Yahir Perez-Berrelleza, IT Portfolio" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts from Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+    <!-- Your CSS file -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/icons/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="assets/icons/favicon-32.png?v=2" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="assets/icons/site.webmanifest?v=2" />
+</head>
+
+<body>
+
+    <!-- Decorative mesh background (cyan/blue network nodes) -->
+    <canvas id="mesh-bg" aria-hidden="true"></canvas>
+
+    <!-- Skip link for accessibility -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="#top" class="wordmark">YAHIR<span class="slash">//</span>Perez-Berrelleza</a>
+
+            <nav class="site-nav" aria-label="Primary">
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span><span></span><span></span>
+                    <span class="sr-only">Menu</span>
+                </button>
+
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#path">Learning Path</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certs">Certifications</a></li>
+                    <li><a href="contact/contact.html" class="btn btn-primary nav-cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+
+        <!-- Hero Section with Terminal Window -->
+        <section class="hero" id="top">
+            <div class="wrap hero-grid">
+
+                <!-- Terminal Window -->
+                <div class="terminal">
+                    <div class="terminal-titlebar">
+                        <span class="dot dot-a" aria-hidden="true"></span>
+                        <span class="dot dot-b" aria-hidden="true"></span>
+                        <span class="dot dot-c" aria-hidden="true"></span>
+                        <!-- Tabs: the first is the terminal itself (not a link); the rest are real links -->
+                        <span class="subtab active" aria-hidden="true">~/portfolio</span>
+                        <a class="subtab" href="#about">About</a>
+                        <a class="subtab" href="#projects">Projects</a>
+                        <a class="subtab" href="#contact">Contact</a>
+                    </div>
+
+                    <div class="terminal-body" id="terminal-body" role="img" aria-label="Terminal window showing introduction commands">
+                        <!-- populated by script.js with a typed sequence; static fallback below -->
+                        <p class="line"><span class="prompt">$</span> whoami</p>
+                        <p class="line output">IT Student, High School & Trade School for IT</p>
+                        <p class="line"><span class="prompt">$</span> cat status.txt</p>
+                        <p class="line output">Available for opportunities • Internships • Freelance projects</p>
+                        <p class="line"><span class="prompt">$</span> <span class="type-cursor">_</span></p>
+                    </div>
+                </div>
+
+                <!-- Hero Text -->
+                <div class="hero-text">
+                    <p class="eyebrow-plain">High School IT Student · Class of 2027</p>
+                    <h1>Building logic that solves real problems.</h1>
+                    <p class="hero-sub">
+                        I'm an IT student focusing on networking, cybersecurity, and network designs.
+                         Available for internships, freelance work, or collaborative
+                        projects.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Work</a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="wrap about-grid">
+                <div class="about-copy">
+                    <h2>About</h2>
+                    <p>
+                        I'm a high school student (Class of 2027) specializing in IT, with a main focus
+                        on networking, cybersecurity, and network designs. My journey into IT started with curiosity into coding
+                        then expanded into physical side of IT, such as networking and hardware.
+                    </p>
+                    <p>
+                        Passionate about building clean network designs, efficient planning and solving complex problems.
+                        Always learning new technologies and working on practical projects base on real-world scenarios.
+                    </p>
+                </div>
+                <aside class="about-status" aria-label="Current status">
+                    <h3>Right now</h3>
+                    <dl class="status-list">
+                        <div class="status-row">
+                            <dt>School</dt>
+                            <dd>Heritage High School</dd>
+                        </div>
+                        <div class="status-row">
+                            <dt>Status</dt>
+                            <dd>Available for opportunities</dd>
+                        </div>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <!-- Replace the school name and years with your own. Copy an <li class="edu-item"> block to add another school. -->
+        <section id="education">
+            <div class="wrap">
+                <h2>Education</h2>
+                <p class="section-lede">Where I studied and the coursework behind my certifications.</p>
+
+                <ol class="edu-list">
+                    <li class="edu-item">
+                        <p class="edu-dates">2023 – 2027</p>
+                        <div class="edu-body">
+                            <h3>Heritage High School, WA</h3>
+                            <p class="edu-program">High School Diploma</p>
+                            <h4 class="edu-label">Relevant coursework</h4>
+                            <ul class="project-tags edu-tags">
+                                <li>Introduction to AP Computer Science</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="edu-item">
+                        <p class="edu-dates">2025 – 2027</p>
+                        <div class="edu-body">
+                            <h3>Cascadia Technical Academy, WA</h3>
+                            <p class="edu-program">Program: Information Technology · 2-year program</p>
+
+                            <!-- Progress line: one <li class="track-step"> per stage, top to bottom.
+                                 Add class "is-current" to the stage you're in now (hollow dot). -->
+                            <ol class="track">
+                                <li class="track-step">
+                                    <h4 class="track-title">Year 1 — IT Foundations</h4>
+                                    <p class="track-meta">2025 – 2026</p>
+                                    <p class="track-text">The core program: how computers, operating systems and basic networks work, built hands-on.</p>
+                                    <h5 class="edu-label">Relevant coursework</h5>
+                                    <ul class="project-tags edu-tags">
+                                        <li>Computer Hardware Fundamentals</li>
+                                        <li>Data Cable Making and Installation</li>
+                                        <li>Operating Systems Fundamentals</li>
+                                        <li>Basic Networking & Security</li>
+                                    </ul>
+                                </li>
+
+                                <li class="track-step is-current">
+                                    <h4 class="track-title">Year 2 — Advanced Networking <span class="track-badge">Selected students only</span></h4>
+                                    <p class="track-meta">2026 – 2027</p>
+                                    <p class="track-text">Only selected students continue to the second year. It goes deeper into networking and IT concepts, with more work on live hardware.</p>
+                                    <h5 class="edu-label">Focus areas</h5>
+                                    <ul class="project-tags edu-tags">
+                                        <li>Student IT Help Desk</li>
+                                        <li>Networking Concepts</li>
+                                        <li>Live Hardware Labs</li>
+                                        <li>Network Security</li>
+                                        <li>CLI Terminal</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <!-- Replace the placeholder text with your own jobs, internships or volunteer work.
+             One <li class="edu-item"> per place you worked. Several roles at the same place?
+             Add more <li class="track-step"> blocks inside its <ol class="track"> and the line joins them. -->
+        <section id="experience">
+            <div class="wrap">
+                <h2>Experience</h2>
+                <p class="section-lede">Where I've put my skills to work.</p>
+
+                <ol class="edu-list">
+                    <li class="edu-item">
+                        <p class="edu-dates">2026 – Present</p>
+                        <div class="edu-body">
+                            <h3>Cascadia Technical Academy, WA</h3>
+                            <p class="edu-program">internship</p>
+
+                            <ol class="track">
+                                <li class="track-step is-current">
+                                    <h4 class="track-title">IT Student Help Desk</h4>
+                                    <p class="track-meta">September 2026 – Present</p>
+                                    <ul class="track-points">
+                                        <li>Managing entire campus as the primary point of contact for IT support requests.</li>
+                                        <li>Solving technical issues and providing assistance to students and staff.</li>
+                                        <li>A tool we used to manage and track support tickets all over campus is Spiceworks.</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Learning Path Section -->
+        <section id="path">
+            <div class="wrap">
+                <h2>Learning Path</h2>
+                <p class="section-lede">My journey into IT — what I've learned so far, what I'm working on, and what's
+                    next.</p>
+
+                <ol class="timeline">
+                    <li class="timeline-item is-done">
+                        <span class="timeline-index">01</span>
+                        <div>
+                            <h3>Year 1 — Foundations</h3>
+                            <p>learning about hardware, beginner level VM learning, making simple LANs.
+                                Tested different operating systems such as Windows, Linux, and macOS.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="timeline-item is-active">
+                        <span class="timeline-index">02</span>
+                        <div>
+                            <h3>Year 2 — Broadening out (current)</h3>
+                            <p>Going deeper into networking concepts and network security. 
+                                Learning business scenrio networking and how to remotely manage a network through CLI and SSH.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-index">03</span>
+                        <div>
+                            <h3>Next certifications</h3>
+                            <p>Continuing to add certifications as I earn them — the certifications section below is
+                                kept current. One goal is to obtain the CompTIA A+ certification.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="wrap">
+                <h2>Skills</h2>
+                <p class="section-lede">Grouped by domain, with an honest assessment of my abilities.</p>
+
+                <div class="skill-groups">
+                    <div class="skill-group">
+                        <h3>Web Development</h3>
+                        <ul class="skill-bars">
+                            <li><span class="skill-name">HTML</span><span class="skill-bar"><span
+                                        style="width:75%"></span></span></li>
+                            <li><span class="skill-name">Python</span><span class="skill-bar"><span
+                                        style="width:30%"></span></span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Cybersecurity</h3>
+                        <ul class="skill-bars">
+                            <li><span class="skill-name">Network Fundamentals & Subnetting</span><span class="skill-bar"><span
+                                        style="width:90%"></span></span></li>
+                            <li><span class="skill-name">Packet & Traffic Analysis</span><span class="skill-bar"><span
+                                        style="width:60%"></span></span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>DevOps</h3>
+                        <ul class="skill-bars">
+                            <li><span class="skill-name">Github</span><span class="skill-bar"><span
+                                        style="width:65%"></span></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tools I use: one <li> per tool. Copy a block to add one. -->
+                <h3 class="tools-subhead">Tools I use</h3>
+                <ul class="tool-list">
+                    <li class="tool">
+                        <span class="tool-name">Wireshark</span>
+                        <span class="tool-use">Packet capture &amp; analysis</span>
+                    </li>
+                    <li class="tool">
+                        <span class="tool-name">Cisco Packet Tracer</span>
+                        <span class="tool-use">Network design &amp; simulation</span>
+                    </li>
+                    <li class="tool">
+                        <span class="tool-name">PuTTY</span>
+                        <span class="tool-use">SSH &amp; serial console access</span>
+                    </li>
+                    <li class="tool">
+                        <span class="tool-name">VS Code</span>
+                        <span class="tool-use">Code &amp; config editing</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="wrap">
+                <h2>Projects</h2>
+                <p class="section-lede">Coursework builds and personal labs. Replace these with your own as you finish
+                    them.</p>
+
+                <div class="project-grid">
+                    <a class="project-card" href="projects/home-lab-network.html" data-project="home-lab-network">
+                        <div class="project-file">~/projects/home-lab-network</div>
+                        <h3>Home Lab Network Build</h3>
+                        <p>Network setup with managed switch, patch panel, and a laptop running Jellyfin and NAS.</p>
+                        <ul class="project-tags">
+                            <li>Networking</li>
+                            <li>VLANs</li>
+                            <li>Subnetting</li>
+                        </ul>
+                        <span class="project-link-hint">View full report <span aria-hidden="true">→</span></span>
+                    </a>
+
+                    <a class="project-card" href="projects/pc-rebuild.html" data-project="pc-rebuild">
+                        <div class="project-file">~/projects/pc-rebuild</div>
+                        <h3>PC Rebuild</h3>
+                        <p>Diagnosed and rebuilt a PC, replaced hardware, and reinstalled Windows.</p>
+                        <ul class="project-tags">
+                            <li>Hardware</li>
+                            <li>Windows</li>
+                            <li>Troubleshooting</li>
+                        </ul>
+                        <span class="project-link-hint">View full report <span aria-hidden="true">→</span></span>
+                    </a>
+
+                    <a class="project-card" href="projects/security-lab.html" data-project="security-lab">
+                        <div class="project-file">~/projects/security-lab</div>
+                        <h3>Security Lab</h3>
+                        <p>Set up a firewall ruleset in a virtual environment and tested it against basic scans.</p>
+                        <ul class="project-tags">
+                            <li>Security</li>
+                            <li>Firewalls</li>
+                            <li>Virtualization</li>
+                        </ul>
+                        <span class="project-link-hint">View full report <span aria-hidden="true">→</span></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certs">
+            <div class="wrap">
+                <h2>Certifications</h2>
+                <p class="section-lede">Certifications earned so far, all through high school coursework. Only real,
+                    earned certifications are listed here.</p>
+
+                <!-- Each certification opens the same popup as the certificates below.
+                     Put its PDF at the data-cert-pdf path (or change the path), and fill in
+                     data-cert-credly / data-cert-linkedin to show those buttons. -->
+                <ul class="cert-list">
+                    <li class="cert-item cert-earned">
+                        <button type="button" class="cert-row" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/device-configuration-and-management.pdf"
+                            data-cert-credly="https://www.credly.com/badges/5a55652d-7a00-45be-8928-a204028f2004/public_url"
+                            data-cert-linkedin="https://www.linkedin.com/in/yahir-perez-berrelleza/">
+                            <span class="cert-status">Earned May 2026</span>
+                            <span class="cert-name">Device Configuration and Management (windows 11)<span class="cert-issuer"> — Pearson IT Specialist
+                            </span></span>
+                            <span class="cert-view">View <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                    <li class="cert-item cert-earned">
+                        <button type="button" class="cert-row" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/21st-century-success-skills.pdf"
+                            data-cert-credly=""
+                            data-cert-linkedin="https://www.linkedin.com/in/yahir-perez-berrelleza/">
+                            <span class="cert-status">Earned Jan 2026</span>
+                            <span class="cert-name">21st Century Success Skills<span class="cert-issuer"> — YouScience
+                            </span></span>
+                            <span class="cert-view">View <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                    <li class="cert-item cert-earned">
+                        <button type="button" class="cert-row" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/computer-systems-1.pdf"
+                            data-cert-credly=""
+                            data-cert-linkedin="https://www.linkedin.com/in/yahir-perez-berrelleza/">
+                            <span class="cert-status">Earned Feb 2026</span>
+                            <span class="cert-name">Computer Systems 1<span class="cert-issuer"> — YouScience
+                            </span></span>
+                            <span class="cert-view">View <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                    <li class="cert-item cert-earned">
+                        <button type="button" class="cert-row" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/computer-systems-2.pdf"
+                            data-cert-credly=""
+                            data-cert-linkedin="https://www.linkedin.com/in/yahir-perez-berrelleza/">
+                            <span class="cert-status">Earned May 2026</span>
+                            <span class="cert-name">Computer Systems 2<span class="cert-issuer"> — YouScience
+                            </span></span>
+                            <span class="cert-view">View <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                </ul>
+
+                <!-- Course certificates: certificate name, then who the course was from.
+                     Clicking a card opens a popup. Fill in the data- attributes:
+                       data-cert-pdf      path to the PDF, e.g. assets/certificates/my-cert.pdf
+                       data-cert-credly   your Credly badge URL   (leave "" to hide the button)
+                       data-cert-linkedin your LinkedIn cert URL  (leave "" to hide the button) -->
+                <h3 class="cert-subhead">Certificates</h3>
+                <ul class="certificate-grid">
+                    <li>
+                        <button type="button" class="certificate-card" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/it-customer-support-basics.pdf"
+                            data-cert-credly="https://www.credly.com/badges/c642ef13-6174-43d9-94cb-d2132920d139/public_url"
+                            data-cert-linkedin="https://www.linkedin.com/in/yahir-perez-berrelleza/">
+                            <span class="certificate-name">IT Customer Support Basics</span>
+                            <span class="certificate-course">Cisco Networking Academy</span>
+                            <span class="certificate-hint">View certificate <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button" class="certificate-card" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/it-hardware-and-software-support.pdf"
+                            data-cert-credly=""
+                            data-cert-linkedin="https://www.linkedin.com/in/yahir-perez-berrelleza/">
+                            <span class="certificate-name">Competency in IT Hardware and Software Support</span>
+                            <span class="certificate-course">CompTIA</span>
+                            <span class="certificate-hint">View certificate <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button" class="certificate-card" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/it-software-and-systems-support.pdf"
+                            data-cert-credly=""
+                            data-cert-linkedin="https://www.linkedin.com/in/yahir-perez-berrelleza/">
+                            <span class="certificate-name">Competency in IT Software and Systems Support</span>
+                            <span class="certificate-course">CompTIA</span>
+                            <span class="certificate-hint">View certificate <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                    <!-- To add another certificate, copy this block:
+                    <li>
+                        <button type="button" class="certificate-card" aria-haspopup="dialog"
+                            data-cert-pdf="assets/certificates/file-name.pdf"
+                            data-cert-credly=""
+                            data-cert-linkedin="">
+                            <span class="certificate-name">Certificate name</span>
+                            <span class="certificate-course">Course by Provider</span>
+                            <span class="certificate-hint">View certificate <span aria-hidden="true">→</span></span>
+                        </button>
+                    </li>
+                    -->
+                </ul>
+
+                <!-- Certificate popup (filled in by script.js) -->
+                <dialog class="cert-dialog" id="cert-dialog" aria-labelledby="cert-dialog-title">
+                    <div class="cert-dialog__head">
+                        <div>
+                            <p class="cert-dialog__eyebrow">Certificate</p>
+                            <h3 class="cert-dialog__title" id="cert-dialog-title"></h3>
+                            <p class="cert-dialog__course"></p>
+                        </div>
+                        <button type="button" class="cert-dialog__close" data-close aria-label="Close">
+                            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+                                <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cert-dialog__viewer">
+                        <iframe title="Certificate PDF" hidden></iframe>
+                        <p class="cert-dialog__empty" hidden>The PDF for this certificate hasn't been added yet.</p>
+                    </div>
+                    <div class="cert-dialog__links">
+                        <a class="btn btn-primary" data-link="pdf" target="_blank" rel="noopener">Open PDF</a>
+                        <a class="btn btn-ghost" data-link="credly" target="_blank" rel="noopener">View on Credly</a>
+                        <a class="btn btn-ghost" data-link="linkedin" target="_blank" rel="noopener">View on LinkedIn</a>
+                    </div>
+                </dialog>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="wrap contact-grid">
+                <div class="contact-intro">
+                    <h2>Let's talk</h2>
+                    <p>
+                        Open to internships, entry-level IT roles, and anyone willing to talk shop
+                        about tech. Send a message directly — I'll respond myself.
+                    </p>
+                </div>
+
+                <!-- Formspree integration for non-blocking submit -->
+                <form class="contact-form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="first-name">First name</label>
+                            <input type="text" id="first-name" name="firstName" autocomplete="given-name" required>
+                        </div>
+                        <div class="field">
+                            <label for="last-name">Last name</label>
+                            <input type="text" id="last-name" name="lastName" autocomplete="family-name" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <!-- Honeypot field to cut down on spam — hidden from real visitors -->
+                    <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off"
+                        aria-hidden="true">
+
+                    <p class="form-note">Your details are only used to reply to you. See the <a href="privacy.html">Privacy Policy</a>.</p>
+
+
+                    <button type="submit" class="btn btn-primary form-submit">Send message</button>
+
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p class="footer-brand">Yahir Perez-Berrelleza - IT Portfolio</p>
+
+            <!-- Add your contact details here -->
+            <ul class="social-links" aria-label="Social media links">
+                <li>
+                    <a href="https://www.linkedin.com/in/yahir-perez-berrelleza/" target="_blank" rel="noopener"
+                        aria-label="LinkedIn profile">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                            <path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.83v1.98h.05c.53-1 1.84-2.06 3.79-2.06 4.06 0 4.81 2.67 4.81 6.14V23h-4v-6.72c0-1.6-.03-3.66-2.23-3.66-2.23 0-2.57 1.74-2.57 3.54V23h-4V8.5z" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/Perez-IT" target="_blank" rel="noopener"
+                        aria-label="GitHub profile">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                            <path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="footer-links" aria-label="Legal">
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms of Service</a></li>
+            </ul>
+
+            <p class="footer-meta">Built by hand, updated as I learn more.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
