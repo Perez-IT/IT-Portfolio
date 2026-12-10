@@ -26,9 +26,7 @@ Built by hand with plain **HTML, CSS and JavaScript**. There's no framework and 
 ├── contact/
 │   └── contact.html      Contact page
 ├── projects/             One write-up page per project
-│   ├── home-lab-network.html
-│   ├── pc-rebuild.html
-│   └── security-lab.html
+│   ├── Corporate-Network.html
 ├── assets/
 │   ├── css/style.css     All styles
 │   ├── js/script.js      All behavior
