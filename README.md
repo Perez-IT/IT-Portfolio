@@ -35,8 +35,7 @@ Built by hand with plain **HTML, CSS and JavaScript**. There's no framework and 
 │   ├── icons/            Favicon, app icons, web manifest
 │   ├── images/           Link-preview image (og-image.png)
 │   └── certificates/     Certificate PDFs shown in the popup
-└── docs/
-    └── DOCUMENTATION.md  Full guide to every file, section and style
+
 ```
 
 ## Run it locally
@@ -71,7 +70,7 @@ The code lives on **GitHub**. **Netlify** hosts the live site and updates it aut
    - **Publish directory:** *(leave empty, or `.`)*
    - The `netlify.toml` file in this folder sets these automatically and overrides the dashboard, so even if Netlify pre-fills something like `dist` or `public`, the right folder is still published.
 3. Click **Deploy**. After a minute the site is live at `https://<random-name>.netlify.app`.
-4. Under **Site configuration → Change site name**, pick a better name, for example `yahir-perez-berrelleza`. The address becomes `https://yahir-perez-berrelleza.netlify.app`.
+
 
 ### 3. After the first deploy
 
@@ -83,5 +82,3 @@ The code lives on **GitHub**. **Netlify** hosts the live site and updates it aut
 Edit the files, then commit and push to GitHub (in GitHub Desktop: *Commit to main* → *Push origin*). Netlify notices the push and republishes the site within a minute or so.
 
 ## Editing
-
-See [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md) for what every section, CSS block and script does, and step-by-step recipes for adding projects, certifications, schools and jobs.
