@@ -1,5 +1,6 @@
 // Project visibility
 const PROJECT_VISIBILITY = {
+  "corporate-network": true,
   "home-lab-network": false,
   "pc-rebuild": false,
   "security-lab": false,
