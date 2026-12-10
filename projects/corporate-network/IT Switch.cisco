@@ -1,0 +1,34 @@
+enable
+config t
+hostname IT-SW1
+vlan 20
+!
+interface range fa0/1 - 12
+    switchport mode access
+    switchport access vlan 20
+!
+do sh vlan brief
+exit
+!
+interface g0/1
+    switchport mode trunk
+exit
+!
+ip domain-name lab.local
+username admin secret cisco123
+enable secret class123
+crypto key generate rsa
+2048
+ip ssh version 2
+!
+!
+line con 0
+    password local
+    login
+exit
+!
+!
+line vty 0 15
+    login local
+    transport input ssh
+exit
