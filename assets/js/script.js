@@ -45,9 +45,11 @@ if (navToggle && navMenu) {
   });
 
   // Reset when the viewport grows to the desktop layout
-  window.matchMedia("(min-width: 900px)").addEventListener("change", (event) => {
-    if (event.matches) setOpen(false);
-  });
+  window
+    .matchMedia("(min-width: 900px)")
+    .addEventListener("change", (event) => {
+      if (event.matches) setOpen(false);
+    });
 }
 
 // Current-section highlight (index.html only): marks the nav link of the
@@ -56,7 +58,10 @@ if (navToggle && navMenu) {
 (function initSectionHighlight() {
   const links = [...document.querySelectorAll('.nav-menu a[href^="#"]')];
   const pairs = links
-    .map((link) => ({ link, section: document.getElementById(link.hash.slice(1)) }))
+    .map((link) => ({
+      link,
+      section: document.getElementById(link.hash.slice(1)),
+    }))
     .filter((p) => p.section);
   if (!pairs.length || !("IntersectionObserver" in window)) return;
 
@@ -460,10 +465,15 @@ document.querySelectorAll("form.contact-form").forEach((contactForm) => {
       const issuer = nameEl?.querySelector(".cert-issuer")?.textContent || "";
       const full = nameEl?.textContent || "";
       title.textContent = full.slice(0, full.length - issuer.length).trim();
-      course.textContent = issuer.replace(/^\s*[—-]\s*/, "").replace(/\s+/g, " ").trim();
+      course.textContent = issuer
+        .replace(/^\s*[—-]\s*/, "")
+        .replace(/\s+/g, " ")
+        .trim();
     } else {
-      title.textContent = card.querySelector(".certificate-name")?.textContent.trim() || "";
-      course.textContent = card.querySelector(".certificate-course")?.textContent.trim() || "";
+      title.textContent =
+        card.querySelector(".certificate-name")?.textContent.trim() || "";
+      course.textContent =
+        card.querySelector(".certificate-course")?.textContent.trim() || "";
     }
     setLink(links.credly, card.dataset.certCredly);
     setLink(links.linkedin, card.dataset.certLinkedin);

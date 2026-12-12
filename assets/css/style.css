@@ -13,7 +13,8 @@
     --border: #2a2a2a;
 
     --text: #f2f2f2;
-    --text-muted: #a3a3a3;      /* 7.4:1 on --background (was #616161, 3.1:1) */
+    --text-muted: #a3a3a3;
+    /* 7.4:1 on --background (was #616161, 3.1:1) */
     --accent: #87ceeb;
     --accent-dark: #00bfff;
     --accent-dim: #add8e6;
@@ -265,7 +266,7 @@ a {
     cursor: pointer;
 }
 
-.nav-toggle > span:not(.sr-only) {
+.nav-toggle>span:not(.sr-only) {
     display: block;
     height: 2px;
     background: var(--text);
@@ -273,15 +274,15 @@ a {
     transition: transform 200ms var(--ease-out), opacity 150ms ease;
 }
 
-.nav-toggle[aria-expanded="true"] > span:nth-child(1) {
+.nav-toggle[aria-expanded="true"]>span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
 }
 
-.nav-toggle[aria-expanded="true"] > span:nth-child(2) {
+.nav-toggle[aria-expanded="true"]>span:nth-child(2) {
     opacity: 0;
 }
 
-.nav-toggle[aria-expanded="true"] > span:nth-child(3) {
+.nav-toggle[aria-expanded="true"]>span:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
 }
 
@@ -397,11 +398,11 @@ a {
 }
 
 /* ---------- Sections ---------- */
-main > section {
+main>section {
     padding-block: var(--section-pad);
 }
 
-main > section + section {
+main>section+section {
     border-top: 1px solid var(--border);
 }
 
@@ -421,7 +422,7 @@ main h2 {
 }
 
 /* ---------- Hero ---------- */
-main > section.hero {
+main>section.hero {
     padding-top: clamp(2.5rem, 1.5rem + 5vw, 6rem);
 }
 
@@ -432,7 +433,8 @@ main > section.hero {
 }
 
 .hero-text {
-    order: -1; /* headline first on small screens */
+    order: -1;
+    /* headline first on small screens */
 }
 
 .eyebrow-plain {
@@ -510,9 +512,19 @@ main > section.hero {
     background: var(--surface-3);
 }
 
-.terminal-titlebar .dot-a { background: var(--accent); }
-.terminal-titlebar .dot-b { background: var(--accent-dark); opacity: 0.7; }
-.terminal-titlebar .dot-c { background: var(--accent-dim); opacity: 0.45; }
+.terminal-titlebar .dot-a {
+    background: var(--accent);
+}
+
+.terminal-titlebar .dot-b {
+    background: var(--accent-dark);
+    opacity: 0.7;
+}
+
+.terminal-titlebar .dot-c {
+    background: var(--accent-dim);
+    opacity: 0.45;
+}
 
 /* Tabs: .active is the terminal's own tab (a label); the others are links
    that jump to sections. */
@@ -530,7 +542,7 @@ a.subtab {
     transition: color 150ms ease, background-color 150ms ease;
 }
 
-.dot-c + .subtab {
+.dot-c+.subtab {
     margin-left: 0.5rem;
 }
 
@@ -542,6 +554,7 @@ a.subtab {
 
 /* Small phones: tighten the tabs so all four fit without clipping */
 @media (max-width: 479px) {
+
     /* very narrow phones (320px): the tabs scroll sideways instead of clipping */
     .terminal-titlebar {
         gap: 0.3rem;
@@ -564,7 +577,7 @@ a.subtab {
         font-size: 0.7rem;
     }
 
-    .dot-c + .subtab {
+    .dot-c+.subtab {
         margin-left: 0.2rem;
     }
 }
@@ -577,7 +590,8 @@ a.subtab {
 }
 
 .terminal-body {
-    min-height: 15.5rem; /* reserve space so typing doesn't shift the layout */
+    min-height: 15.5rem;
+    /* reserve space so typing doesn't shift the layout */
     padding: 1.25rem 1.25rem 1.5rem;
     font-family: var(--font-mono);
     font-size: clamp(0.8rem, 0.76rem + 0.2vw, 0.9rem);
@@ -608,7 +622,9 @@ a.subtab {
 }
 
 @keyframes blink {
-    50% { opacity: 0; }
+    50% {
+        opacity: 0;
+    }
 }
 
 @media (min-width: 1024px) {
@@ -619,19 +635,32 @@ a.subtab {
 
 /* Hero entrance: a one-time "rare" moment, staggered */
 @media (prefers-reduced-motion: no-preference) {
-    .hero-text > *,
+
+    .hero-text>*,
     .hero .terminal {
         animation: rise 500ms var(--ease-out) both;
     }
 
-    .hero-text > :nth-child(2) { animation-delay: 50ms; }
-    .hero-text > :nth-child(3) { animation-delay: 110ms; }
-    .hero-text > :nth-child(4) { animation-delay: 160ms; }
-    .hero .terminal { animation-delay: 140ms; }
+    .hero-text> :nth-child(2) {
+        animation-delay: 50ms;
+    }
+
+    .hero-text> :nth-child(3) {
+        animation-delay: 110ms;
+    }
+
+    .hero-text> :nth-child(4) {
+        animation-delay: 160ms;
+    }
+
+    .hero .terminal {
+        animation-delay: 140ms;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .hero-text > *,
+
+    .hero-text>*,
     .hero .terminal {
         animation: fade 300ms ease both;
     }
@@ -649,7 +678,9 @@ a.subtab {
 }
 
 @keyframes fade {
-    from { opacity: 0; }
+    from {
+        opacity: 0;
+    }
 }
 
 /* ---------- About ---------- */
@@ -667,7 +698,7 @@ a.subtab {
     color: var(--text-muted);
 }
 
-.about-copy p + p {
+.about-copy p+p {
     margin-top: 1rem;
 }
 
@@ -875,7 +906,7 @@ a.subtab {
     padding-left: 1.1rem;
 }
 
-.track-points li + li {
+.track-points li+li {
     margin-top: 0.3rem;
 }
 
@@ -992,7 +1023,7 @@ a.subtab {
     border-radius: 999px;
 }
 
-.skill-bar > span {
+.skill-bar>span {
     display: block;
     height: 100%;
     background: linear-gradient(90deg, var(--accent-dark), var(--accent));
@@ -1000,11 +1031,15 @@ a.subtab {
 }
 
 @media (min-width: 768px) {
-    .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .skill-groups {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (min-width: 1024px) {
-    .skill-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .skill-groups {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 /* Tools I use: small cards under the skill groups */
@@ -1049,7 +1084,9 @@ a.subtab {
 }
 
 @media (min-width: 1024px) {
-    .tool-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tool-list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
 /* ---------- Projects ---------- */
@@ -1138,11 +1175,15 @@ a.subtab {
 }
 
 @media (min-width: 768px) {
-    .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (min-width: 1024px) {
-    .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .project-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 /* ---------- Certifications ---------- */
@@ -1278,7 +1319,7 @@ a.subtab {
     list-style: none;
 }
 
-.certificate-grid > li {
+.certificate-grid>li {
     display: grid;
 }
 
@@ -1339,11 +1380,15 @@ a.subtab {
 }
 
 @media (min-width: 768px) {
-    .certificate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .certificate-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (min-width: 1024px) {
-    .certificate-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .certificate-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 /* Certificate popup (native <dialog>: focus trap, Escape and focus return built in) */
@@ -1515,6 +1560,7 @@ html:has(.cert-dialog[open]) {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .cert-dialog,
     .cert-dialog:not([open]) {
         transform: none;
@@ -1533,7 +1579,7 @@ html:has(.cert-dialog[open]) {
     gap: 2.5rem;
 }
 
-main > section.page-section {
+main>section.page-section {
     padding-top: clamp(2rem, 1.5rem + 3vw, 4rem);
 }
 
@@ -1603,7 +1649,8 @@ main > section.page-section {
     min-height: 44px;
     padding: 0.7rem 0.85rem;
     font: inherit;
-    font-size: 16px; /* stops iOS zooming on focus */
+    font-size: 16px;
+    /* stops iOS zooming on focus */
     color: var(--text);
     background: var(--background);
     border: 1px solid var(--surface-3);
@@ -1665,8 +1712,13 @@ main > section.page-section {
     display: none;
 }
 
-.form-status.is-success { color: var(--success); }
-.form-status.is-error { color: var(--danger); }
+.form-status.is-success {
+    color: var(--success);
+}
+
+.form-status.is-error {
+    color: var(--danger);
+}
 
 .form-submit {
     justify-self: start;
@@ -1740,7 +1792,7 @@ main > section.page-section {
     color: var(--accent);
 }
 
-.prose ol > li::marker {
+.prose ol>li::marker {
     font-family: var(--font-mono);
     font-size: 0.85em;
 }
