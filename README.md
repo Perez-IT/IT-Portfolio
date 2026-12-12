@@ -80,3 +80,5 @@ The code lives on **GitHub**. **Netlify** hosts the live site and updates it aut
 Edit the files, then commit and push to GitHub (in GitHub Desktop: *Commit to main* → *Push origin*). Netlify notices the push and republishes the site within a minute or so.
 
 ## Editing
+
+- I will be updating either weekly or monthly on how I am growing, along with adding new certificates/certifications.
